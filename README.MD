@@ -132,4 +132,4 @@ More projects coming soon.
 ## 📫 Connect
 
 - GitHub: [komeilyeganeh](https://github.com/komeilyeganeh)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/komeil-yeganeh)
+- LinkedIn: [komeilyeganeh](https://linkedin.com/in/komeil-yeganeh)
